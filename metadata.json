@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ETM CAN Module",
+  "description": "A J1939 CAN Bus reader and hacker tool using the Lawicell protocol, designed for mobile use with a dark gray theme and red branding.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "geolocation"
+  ]
+}
